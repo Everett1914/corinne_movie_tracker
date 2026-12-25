@@ -7,40 +7,40 @@
  </head>
  <body>      
  <br>
-  <form #data = "ngForm" (ngSubmit) = "onClickSubmit(data.value)" >
+  <form #data = "ngForm" (ngSubmit) = "onClickSubmit(data.value); data.reset()" >
 
     <label for="new-show" class = "inp_lab">Name    </label>
-    <input type = "text" class = "inp_lab" name = "name" placeholder = "Name" #showName ngModel>
+    <input type = "text" class = "inp_lab" name = "name" placeholder = "Name" ngModel>
     <br><br>
     <label for="new-show" class = "inp_lab">Genre   </label>
-    <input type = "text" class = "inp_lab" name = "genre" placeholder = "Genre" #showGenre ngModel>
+    <input type = "text" class = "inp_lab" name = "genre" placeholder = "Genre" ngModel>
     <br><br>
     <label for="new-show" class = "inp_lab">Source  </label>
-    <input type = "text" class = "inp_lab" name = "source" placeholder = "Source" #showSource ngModel>
+    <input type = "text" class = "inp_lab" name = "source" placeholder = "Source" ngModel>
     <br><br>
     <label for="new-show" class = "inp_lab">Cost    </label>
-    <input type = "text" class = "inp_lab" name = "cost" placeholder = "Cost" #showCost ngModel>
+    <input type = "text" class = "inp_lab" name = "cost" placeholder = "Cost" ngModel>
     <br><br>
     <label for="new-show" class = "inp_lab">Type    </label>
-    <input type = "text" class = "inp_lab" name = "type" placeholder = "Type" #showType ngModel>
+    <input type = "text" class = "inp_lab" name = "type" placeholder = "Type" ngModel>
     <br><br>
     <div class = "wrapper">
       <div class = "radio_group">      
-        <input type = "radio" name = "rating" value="Love" #showRating ngModel> 
+        <input type = "radio" name = "rating" value="Love" ngModel> 
         <label for="like">
           <em class = "far fa-thumbs-up fa-lg"></em>
         </label>
       </div>
 
       <div class = "radio_group">      
-        <input type = "radio" name = "rating" value="Like" #showRating ngModel>
+        <input type = "radio" name = "rating" value="Like" ngModel>
         <label for="like">
           <em class = "far fa-thumbs-up"></em>
         </label>
       </div>
 
       <div class = "radio_group">      
-        <input type = "radio" name = "rating" value="Dislike" #showRating ngModel> 
+        <input type = "radio" name = "rating" value="Dislike" ngModel> 
         <label for="like">
           <em class = "far fa-thumbs-down"></em>
         </label>
@@ -49,7 +49,7 @@
 
     <br> 
 
-    <button class="btn" (click)="showName.value=''; showGenre.value=''; showSource.value=''; showCost.value=''; showType.value=''; showRating.value=''">Submit</button> 
+    <button class="btn" type="submit">Submit</button> 
 
   </form>
 
